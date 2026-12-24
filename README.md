@@ -28,7 +28,7 @@ Made by [Aurelius121AD](https://github.com/Aurelius121AD). It works in the brows
 
 ---
 
-The people and places in these pictures are made up. MeetPin's source code is private; this page only shows the project.
+The people and places in these pictures are made up. This page only shows the project. MeetPin is open source under the MIT licence: [see the code](https://github.com/Aurelius121AD/meetpin-code).
 
 Maps © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors, [OpenFreeMap](https://openfreemap.org) and OpenMapTiles. Routes by TomTom and Valhalla.
 
